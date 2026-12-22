@@ -1,3 +1,3 @@
 export function parsePrice(raw) {
-  return parseFloat(raw);
+  return Number.parseFloat(raw);
 }
