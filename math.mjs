@@ -3,5 +3,5 @@ export function add(a, b) {
 }
 
 export function parseCount(raw) {
-  return parseInt(raw, 10);
+  return Number.parseInt(raw, 10);
 }
