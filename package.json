@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "test": "node --test math.test.mjs converter.test.mjs",
-    "build": "node --check math.mjs && node --check converter.mjs"
+    "test": "node --test math.test.mjs converter.test.mjs metrics.test.mjs",
+    "build": "node --check math.mjs && node --check converter.mjs && node --check metrics.mjs"
   }
 }
