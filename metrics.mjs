@@ -1,3 +1,3 @@
 export function parseLatencyMs(raw) {
-  return parseInt(raw, 10);
+  return Number.parseInt(raw, 10);
 }
